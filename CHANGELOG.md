@@ -6,15 +6,15 @@ First release of `@yogyoung-code/ai-brand-kit`.
 
 ### Added
 
-- **13 components**: trust layer (7) + logo system (4) + master-brand (2)
-- **11 token constants**: product primary colors / endorsement rules / wordmark sizing
-- **12 master-brand SVG**: 4 variants × 3 compositions
-- **Build**: ESM + CJS + TypeScript types · React 18+19 peer
+- 13 components: trust layer (7) + logo system (4) + master-brand (2)
+- 11 token constants: product primary colors / endorsement / wordmark sizing
+- 12 master-brand SVG: 4 variants × 3 compositions
+- Build: ESM + CJS + TypeScript types · React 18 + 19 peer
 
 ### Notes
 
-- ⚠️ **Early development phase** (v0.x.x): API not yet stable; pin exact versions
-- Signed off: Tech Lead + Sponsor (per `06a-npm-semver.md` v0.2 MINOR sign-off)
+- Early development phase (v0.x.x): API not stable; pin exact versions
+- Signed off: Tech Lead + Sponsor
 
 ### Stats
 
